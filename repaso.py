@@ -1,7 +1,17 @@
-cantidad = 15
-precio_x_caja = 13.50
-producto = "Platano"
+for n in range(2,7):
+    print(n)
 
-print(type(cantidad))
-print(type(precio_x_caja))
-print(type(producto))
+def triple(n):
+    return 3*n
+resultado=triple(7)
+print(resultado)
+
+ventas = [4, 8, 12, 16, 20]
+print(ventas[1:4])
+
+suma = 0
+for x in range(1,5):
+    suma += x
+print(suma)
+
+print(prueba)
