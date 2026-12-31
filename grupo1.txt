@@ -1,1 +1,2 @@
 ventas 10
+ventas 30
